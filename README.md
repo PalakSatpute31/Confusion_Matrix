@@ -237,6 +237,3 @@ plt.show()
 
 ---
 
-## 11. License
-
-This documentation is released under the [MIT License](LICENSE).
